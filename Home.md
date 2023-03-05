@@ -6,7 +6,7 @@
 
 * 2023.02.16 ~ 2023.02.27 v1.0.0 2023.03.03 배포
 
-## 테스트 버전
+## v1.0.0
 * 스스로 학습해서 개발해보고자 하는 욕심에 팀원 없이 단독으로 기획, 디자인, 프론트, 백엔드 개발을 진행했습니다.<br>
 * 프론트 깃허브 링크: [https://github.com/acwell94/3daDaily](https://github.com/acwell94/3daDaily)<br>
 * 서버 깃허브 링크: [https://github.com/acwell94/3daDaily_back](https://github.com/acwell94/3daDaily_back)<br>
