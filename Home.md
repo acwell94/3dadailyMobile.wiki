@@ -10,8 +10,7 @@
 * 스스로 학습해서 개발해보고자 하는 욕심에 팀원 없이 단독으로 기획, 디자인, 프론트, 백엔드 개발을 진행했습니다.<br>
 * 프론트 깃허브 링크: [https://github.com/acwell94/3daDaily](https://github.com/acwell94/3daDaily)<br>
 * 서버 깃허브 링크: [https://github.com/acwell94/3daDaily_back](https://github.com/acwell94/3daDaily_back)<br>
-<br>
-* 리액트를 이용하여 빠르게 배포할 수 있도록 React-Native-Expo를 이용하여 개발하였습니다.
+* React-Native-Expo를 이용하여 개발하였습니다.
 
 ## 이후
 * 푸시 알림을 이용하여 알림을 보낼 수 있는 기능을 개발할 예정입니다.
